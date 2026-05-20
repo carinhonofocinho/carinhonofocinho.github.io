@@ -21,20 +21,26 @@
   <style>
     /* RESET & BASE */
     :root {
-      --primary: #2563EB;
-      --primary-hover: #1D4ED8;
-      --accent: #10B981;
-      --accent-soft: #ECFDF5;
-      --bg: #FFFFFF;
-      --bg-alt: #F8FAFC;
-      --text: #0F172A;
-      --text-muted: #475569;
-      --border: #E2E8F0;
-      --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
-      --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
-      --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+      /* Palette Warm & Cozy Premium */
+      --primary: #E68A00; /* Warm Amber Dourado Mel */
+      --primary-hover: #CC7A00;
+      --accent: #0D9488; /* Verde Sálvia Profissional/Veterinário */
+      --accent-soft: #F0FDF4; /* Verde Sálvia ultra suave */
+      --bg: #FFFDF9; /* Fundo Creme/Baunilha Acolhedor */
+      --bg-alt: #FAF6F0; /* Areia Quente/Creme Alternativo */
+      --text: #2A2421; /* Cocoa Escuro/Café para alto contraste e calor */
+      --text-muted: #615551; /* Marrom Acentuado Muted */
+      --border: #EFE9DF; /* Borda Areia Fina */
+      --glass-bg: rgba(255, 253, 249, 0.85);
+      --glass-border: rgba(230, 138, 0, 0.15);
+      --shadow-sm: 0 2px 4px 0 rgba(42, 36, 33, 0.02);
+      --shadow: 0 10px 25px -5px rgba(42, 36, 33, 0.06), 0 8px 16px -6px rgba(42, 36, 33, 0.04);
+      --shadow-lg: 0 25px 50px -12px rgba(230, 138, 0, 0.08), 0 12px 24px -8px rgba(42, 36, 33, 0.06);
       --font-title: 'Outfit', sans-serif;
       --font-body: 'Inter', sans-serif;
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
     }
 
     * {
@@ -63,11 +69,12 @@
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(255, 255, 255, 0.8);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border-b: 1px solid var(--border);
-      transition: background 0.3s ease;
+      background: var(--glass-bg);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 30px rgba(42, 36, 33, 0.03);
     }
 
     nav {
@@ -82,6 +89,21 @@
       align-items: center;
       gap: 10px;
       text-decoration: none;
+    }
+
+    .logo-img {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+      background-color: white;
+      border: 2px solid var(--bg);
+      box-shadow: 0 0 0 2px var(--primary), 0 6px 16px rgba(230, 138, 0, 0.25);
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    
+    .logo-container:hover .logo-img {
+      transform: scale(1.08) rotate(-3deg);
     }
 
     .logo-text {
@@ -125,14 +147,14 @@
       border-radius: 9999px;
       font-weight: 600;
       font-size: 0.9rem;
-      transition: all 0.2s ease;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
       box-shadow: var(--shadow-sm);
     }
 
     .btn-nav-cta:hover {
       background-color: var(--primary-hover);
-      transform: translateY(-1px);
-      box-shadow: var(--shadow);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(230, 138, 0, 0.25);
     }
 
     /* HERO SECTION */
@@ -165,7 +187,7 @@
       font-weight: 600;
       font-size: 0.85rem;
       margin-bottom: 24px;
-      border: 1px solid rgba(16, 185, 129, 0.2);
+      border: 1px solid rgba(13, 148, 136, 0.2);
     }
 
     .hero-title {
@@ -181,6 +203,7 @@
     .hero-title span {
       background: linear-gradient(135deg, var(--primary), var(--accent));
       -webkit-background-clip: text;
+      background-clip: text;
       -webkit-text-fill-color: transparent;
     }
 
@@ -206,17 +229,17 @@
       color: white;
       text-decoration: none;
       padding: 16px 32px;
-      border-radius: 12px;
+      border-radius: var(--radius-md);
       font-weight: 700;
       font-size: 1.05rem;
-      transition: all 0.25s ease;
-      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      box-shadow: 0 6px 18px rgba(230, 138, 0, 0.2);
     }
 
     .btn-primary:hover {
       background-color: var(--primary-hover);
-      transform: translateY(-2px) scale(1.01);
-      box-shadow: 0 8px 20px rgba(37, 99, 235, 0.35);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 25px rgba(230, 138, 0, 0.35);
     }
 
     .btn-secondary {
@@ -227,26 +250,27 @@
       color: var(--text-muted);
       text-decoration: none;
       padding: 16px 32px;
-      border-radius: 12px;
+      border-radius: var(--radius-md);
       font-weight: 600;
       font-size: 1.05rem;
       border: 1px solid var(--border);
-      transition: all 0.25s ease;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
     .btn-secondary:hover {
       color: var(--text);
       border-color: var(--text);
       background-color: var(--bg-alt);
+      transform: translateY(-1px);
     }
 
     .hero-image-wrapper {
       position: relative;
-      border-radius: 24px;
+      border-radius: var(--radius-lg);
       overflow: hidden;
       box-shadow: var(--shadow-lg);
       transform: rotate(1deg);
-      transition: transform 0.3s ease;
+      transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
     .hero-image-wrapper:hover {
@@ -287,7 +311,7 @@
     }
 
     .trust-stars {
-      color: #FBBF24;
+      color: #D97706;
       display: flex;
       gap: 2px;
     }
@@ -328,25 +352,27 @@
     }
 
     .feature-card {
-      background-color: white;
+      background-color: var(--bg);
       padding: 40px;
-      border-radius: 20px;
+      border-radius: var(--radius-lg);
       border: 1px solid var(--border);
-      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
       position: relative;
       overflow: hidden;
+      box-shadow: var(--shadow-sm);
     }
 
     .feature-card:hover {
-      transform: translateY(-5px);
+      transform: translateY(-8px);
       border-color: var(--primary);
       box-shadow: var(--shadow-lg);
+      background-color: #FFFFFF;
     }
 
     .feature-icon-wrapper {
       width: 64px;
       height: 64px;
-      border-radius: 16px;
+      border-radius: var(--radius-md);
       background-color: var(--bg-alt);
       color: var(--primary);
       display: flex;
@@ -354,12 +380,13 @@
       justify-content: center;
       font-size: 1.75rem;
       margin-bottom: 24px;
-      transition: all 0.3s ease;
+      transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
     .feature-card:hover .feature-icon-wrapper {
       background-color: var(--primary);
       color: white;
+      transform: scale(1.1) rotate(5deg);
     }
 
     .feature-card h3 {
@@ -391,7 +418,7 @@
     }
 
     .gallery-img-wrapper {
-      border-radius: 20px;
+      border-radius: var(--radius-lg);
       overflow: hidden;
       box-shadow: var(--shadow);
       position: relative;
@@ -401,7 +428,7 @@
       content: "";
       position: absolute;
       inset: 0;
-      background: linear-gradient(to top, rgba(15, 23, 42, 0.4), transparent);
+      background: linear-gradient(to top, rgba(42, 36, 33, 0.4), transparent);
       opacity: 0;
       transition: opacity 0.3s ease;
     }
@@ -415,7 +442,7 @@
       height: 220px;
       object-fit: cover;
       display: block;
-      transition: transform 0.3s ease;
+      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
     .gallery-img-wrapper:hover .gallery-img {
@@ -454,6 +481,144 @@
       color: var(--accent);
     }
 
+    /* INSTAGRAM VIDEO TOUR SECTION */
+    .video-section {
+      padding: 100px 0;
+      background-color: var(--bg-alt);
+    }
+
+    .video-wrapper {
+      max-width: 800px;
+      margin: 0 auto;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid var(--border);
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background-color: #2A2421;
+    }
+
+    .video-cover {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 2;
+      transition: opacity 0.5s ease;
+    }
+
+    .video-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(42, 36, 33, 0.4);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      z-index: 3;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .video-overlay:hover {
+      background: rgba(42, 36, 33, 0.25);
+    }
+
+    .play-button {
+      width: 80px;
+      height: 80px;
+      background-color: var(--primary);
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 30px rgba(230, 138, 0, 0.4);
+      transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      border: 4px solid white;
+    }
+
+    .video-overlay:hover .play-button {
+      transform: scale(1.15);
+      box-shadow: 0 12px 35px rgba(230, 138, 0, 0.6);
+      background-color: var(--primary-hover);
+    }
+
+    .play-button svg {
+      margin-left: 6px;
+    }
+
+    .video-overlay-text {
+      color: white;
+      font-weight: 700;
+      margin-top: 20px;
+      font-size: 1.15rem;
+      font-family: var(--font-title);
+      text-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+    }
+
+    .video-container {
+      width: 100%;
+      height: 100%;
+      border: none;
+      z-index: 1;
+      display: none;
+    }
+
+    .video-container.active {
+      display: block;
+    }
+
+    /* BEST OFFER GUARANTEE */
+    .guarantee-card {
+      background: linear-gradient(135deg, #FFFDF9 0%, #FAF6F0 100%);
+      border: 2px dashed rgba(230, 138, 0, 0.3);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      margin-top: 48px;
+      max-width: 900px;
+      margin-left: auto;
+      margin-right: auto;
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      box-shadow: var(--shadow-sm);
+      transition: all 0.3s ease;
+    }
+
+    .guarantee-card:hover {
+      border-color: var(--primary);
+      box-shadow: var(--shadow);
+      transform: translateY(-2px);
+    }
+
+    .guarantee-icon {
+      font-size: 3rem;
+      flex-shrink: 0;
+      animation: pulse-slow 3s infinite;
+    }
+
+    @keyframes pulse-slow {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.08); }
+    }
+
+    .guarantee-content h4 {
+      font-family: var(--font-title);
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+
+    .guarantee-content p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
     /* TESTIMONIALS */
     .testimonials-grid {
       display: grid;
@@ -462,18 +627,27 @@
     }
 
     .testimonial-card {
-      background-color: white;
+      background-color: var(--bg);
       padding: 40px;
-      border-radius: 24px;
+      border-radius: var(--radius-lg);
       border: 1px solid var(--border);
       position: relative;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+      box-shadow: var(--shadow-sm);
+      transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .testimonial-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-lg);
+      background-color: #FFFFFF;
+      border-color: var(--primary);
     }
 
     .testimonial-stars {
-      color: #FBBF24;
+      color: #D97706;
       display: flex;
       gap: 4px;
       margin-bottom: 20px;
@@ -482,7 +656,7 @@
     .testimonial-text {
       font-size: 1rem;
       color: var(--text-muted);
-      italic: true;
+      font-style: italic;
       margin-bottom: 32px;
       line-height: 1.6;
     }
@@ -528,25 +702,34 @@
     }
 
     .service-card {
-      background-color: white;
-      border-radius: 24px;
+      background-color: var(--bg);
+      border-radius: var(--radius-lg);
       border: 1px solid var(--border);
       padding: 48px;
       position: relative;
-      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+      box-shadow: var(--shadow-sm);
     }
 
     .service-card:hover {
-      transform: translateY(-5px);
+      transform: translateY(-8px);
       box-shadow: var(--shadow-lg);
+      background-color: #FFFFFF;
+      border-color: rgba(230, 138, 0, 0.2);
     }
 
     .service-card.featured {
-      border: 2px solid var(--primary);
+      background-color: #FFFFFF;
+      border: 2.5px solid var(--primary);
       box-shadow: var(--shadow);
+    }
+
+    .service-card.featured:hover {
+      box-shadow: var(--shadow-lg), 0 12px 30px rgba(230, 138, 0, 0.15);
+      border-color: var(--primary);
     }
 
     .service-badge {
@@ -562,6 +745,7 @@
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.5px;
+      box-shadow: 0 4px 10px rgba(230, 138, 0, 0.25);
     }
 
     .service-header h3 {
@@ -619,11 +803,11 @@
       width: 100%;
       text-align: center;
       padding: 16px;
-      border-radius: 12px;
+      border-radius: var(--radius-md);
       text-decoration: none;
       font-weight: 700;
       font-size: 1rem;
-      transition: all 0.2s ease;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
       background-color: var(--bg-alt);
       color: var(--text);
       border: 1px solid var(--border);
@@ -633,12 +817,13 @@
       background-color: var(--primary);
       color: white;
       border: none;
-      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.15);
+      box-shadow: 0 4px 12px rgba(230, 138, 0, 0.2);
     }
 
     .service-card.featured .btn-service:hover {
       background-color: var(--primary-hover);
-      box-shadow: 0 6px 18px rgba(37, 99, 235, 0.25);
+      box-shadow: 0 8px 20px rgba(230, 138, 0, 0.35);
+      transform: translateY(-1px);
     }
 
     .btn-service:hover {
@@ -673,7 +858,7 @@
     }
 
     .faq-question svg {
-      transition: transform 0.2s ease;
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
       color: var(--text-muted);
       flex-shrink: 0;
     }
@@ -703,13 +888,14 @@
     }
 
     .cta-banner-content {
-      background: linear-gradient(135deg, #EFF6FF 0%, #ECFDF5 100%);
-      border: 1px solid var(--border);
-      border-radius: 32px;
+      background: linear-gradient(135deg, #FFF8EC 0%, #FFF1DC 50%, #F0FDF4 100%);
+      border: 1px solid rgba(230, 138, 0, 0.15);
+      border-radius: var(--radius-lg);
       padding: 80px 48px;
       text-align: center;
       position: relative;
       overflow: hidden;
+      box-shadow: var(--shadow);
     }
 
     .cta-banner-content h2 {
@@ -772,16 +958,23 @@
       right: 32px;
       width: 64px;
       height: 64px;
-      background-color: #25D366;
-      border-radius: 50%;
       display: flex;
       align-items: center;
       justify-content: center;
-      color: white;
-      box-shadow: 0 4px 16px rgba(37, 211, 102, 0.4);
       z-index: 1000;
       transition: all 0.3s ease;
       text-decoration: none;
+      border-radius: 50%;
+      background-color: transparent; /* Remove variação de cor */
+      box-shadow: 0 4px 16px rgba(37, 211, 102, 0.4);
+    }
+
+    .floating-whatsapp img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 50%;
+      transition: all 0.3s ease;
     }
 
     .floating-whatsapp::after {
@@ -792,6 +985,7 @@
       border: 2px solid #25D366;
       opacity: 0.4;
       animation: pulse 2s infinite;
+      z-index: -1;
     }
 
     .floating-whatsapp:hover {
@@ -840,6 +1034,26 @@
     }
 
     @media (max-width: 768px) {
+      nav {
+        gap: 12px;
+      }
+      
+      .logo-img {
+        width: 38px;
+        height: 38px;
+      }
+
+      .logo-text {
+        font-size: 1.15rem;
+      }
+
+      .btn-nav-cta {
+        padding: 8px 14px;
+        font-size: 0.8rem;
+        text-align: center;
+        line-height: 1.2;
+      }
+
       .nav-links {
         display: none;
       }
@@ -876,8 +1090,7 @@
 
   <!-- FLOATING WHATSAPP -->
   <a href="https://wa.me/5519988344341?text=Ol%C3%A1%20tia%20Ju!%20Quero%20conversar%20sobre%20a%20hospedagem/creche%20do%20meu%20pet." class="floating-whatsapp" target="_blank" aria-label="Falar no WhatsApp">
-    <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
-      <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.858-4.379 9.86-9.761.001-2.607-1.004-5.059-2.83-6.892-1.827-1.83-4.259-2.837-6.877-2.837-5.443 0-9.865 4.382-9.867 9.763-.001 1.73.473 3.42 1.368 4.908l-.989 3.607 3.71-.972zm11.724-4.82c-.104-.174-.388-.28-.775-.473-.388-.194-2.296-1.133-2.648-1.26-.352-.127-.61-.19-.863.19-.252.379-.98 1.261-1.201 1.512-.22.253-.443.281-.83.087-.388-.193-1.637-.602-3.115-1.921-1.15-1.026-1.925-2.293-2.15-2.681-.22-.389-.023-.6.171-.793.176-.174.388-.452.582-.678.194-.225.258-.388.388-.647.13-.258.064-.485-.032-.678-.096-.194-.863-2.079-1.187-2.861-.315-.76-.639-.657-.863-.668-.223-.01-.478-.012-.734-.012-.255 0-.671.096-.1.02.571.597 1.94 1.942 2.213 2.1 2.766 2.222 2.766 5.258 0 7.48L11.83 20.89c-2.483.99-4.307.729-5.184.582-.416-.07-1.26-.263-2.297-1.26-.351-.339-.553-.8-.553-1.28v-1.1c.383-.356.764-.712 1.15-1.07zm0 0"/></svg>
+    <img src="./images/whatsapp.png" alt="WhatsApp">
   </a>
 
   <!-- HEADER -->
@@ -885,10 +1098,7 @@
     <div class="container">
       <nav>
         <a href="#" class="logo-container">
-          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 5c.67 0 1.35.09 2 .26 1.78-2 2.5-1.85 2.5-1.85.5.8 1.5 2.45.5 4.5 1.8 1.9 2.5 4.15 2.5 6.75 0 6-3.5 7.5-7.5 7.5-3.6 0-7.5-1.1-7.5-7.5 0-2.6.7-4.85 2.5-6.75-.9-2-.05-3.7.5-4.5 0 0 .7-.15 2.5 1.85.65-.17 1.33-.26 2-.26z"/>
-            <path d="M8 14c.5 1 1.5 2 4 2s3.5-1 4-2"/>
-          </svg>
+          <img src="./images/logo.png" alt="Carinho no Focinho Logo" class="logo-img">
           <span class="logo-text">Carinho<span>noFocinho</span></span>
         </a>
         <ul class="nav-links">
@@ -914,7 +1124,7 @@
             <span style="font-size: 1.1rem; line-height: 1;">🐾</span> Hospedagem Familiar & Daycare
           </div>
           <h1 class="hero-title">Viaje sem culpa. Seu pet em um <span>lar de verdade.</span></h1>
-          <p class="hero-desc">Hospedagem pet familiar e creche no Taquaral, Campinas. Ambiente 100% livre de gaiolas e cuidado individualizado por bióloga e auxiliar veterinária.</p>
+          <p class="hero-desc">Hospedagem pet familiar e creche no Taquaral, Campinas. Ambiente 100% livre de gaiolas e cuidado individualizado por bióloga e auxiliar veterinária.<br><br><span style="font-family: var(--font-title); font-weight: 800; color: var(--primary);">Exclusivo para pequeno porte</span></p>
           <div class="hero-ctas">
             <a href="https://wa.me/5519988344341?text=Ol%C3%A1%20tia%20Ju!%20Gostaria%20de%20reservar%20uma%20vaga%20de%20hospedagem%20para%20meu%20pet." class="btn-primary" target="_blank">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 9h12v2H6V9zm8 5H6v-2h8v2zm4-6H6V6h12v2z"/></svg>
@@ -926,7 +1136,7 @@
           </div>
         </div>
         <div class="hero-image-wrapper">
-          <img src="./images/hero_dog.png" alt="Cão feliz brincando no gramado" class="hero-image" priority="true">
+          <img src="./images/salsicha_arlequim.png" alt="Salsicha arlequim brincando no gramado" class="hero-image" priority="true">
         </div>
       </div>
     </div>
@@ -1026,7 +1236,7 @@
             <img src="./images/dogs_playing.png" alt="Cães socializando no quintal" class="gallery-img">
           </div>
           <div class="gallery-img-wrapper" style="grid-column: span 2;">
-            <img src="./images/hero_dog.png" alt="Cão correndo na grama" class="gallery-img" style="height: 180px;">
+            <img src="./images/pequeno_porte.png" alt="Cão de pequeno porte correndo na grama" class="gallery-img" style="height: 180px;">
           </div>
         </div>
         <div class="space-content">
@@ -1046,8 +1256,40 @@
               Enriquecimento ambiental para gasto de energia mental e física
             </li>
           </ul>
-          <a href="https://wa.me/5519988344341?text=Ol%C3%A1%20tia%20Ju!%20Gostaria%20de%20agendar%20uma%20visita%20para%20conhecer%20o%20espa%C3%A7o." class="btn-secondary" target="_blank">Agendar Visita Sem Compromisso</a>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOUR PELO AMBIENTE -->
+  <section class="video-section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Conheça o Nosso Quintal e Espaço 🐾</h2>
+        <p class="section-subtitle">Assista ao vídeo e veja como é a rotina de diversão, carinho e relaxamento livre de gaiolas no Carinho no Focinho.</p>
+      </div>
+
+      <div class="video-wrapper">
+        <!-- Cover and Play Trigger -->
+        <img src="./images/dogs_playing.png" alt="Capa do vídeo da apresentação do espaço" class="video-cover" id="videoCover">
+        <div class="video-overlay" id="videoOverlay" onclick="playTourVideo()">
+          <div class="play-button">
+            <svg width="28" height="32" viewBox="0 0 28 32" fill="currentColor">
+              <path d="M28 16L0 32V0L28 16Z"/>
+            </svg>
+          </div>
+          <span class="video-overlay-text">Assistir Apresentação do Ambiente</span>
+        </div>
+        
+        <!-- Video Player -->
+        <video 
+          id="tourVideoPlayer" 
+          class="video-container" 
+          controls 
+          preload="none">
+          <source src="./images/Apresentação Ambiente.mp4" type="video/mp4">
+          Seu navegador não suporta a tag de vídeo.
+        </video>
       </div>
     </div>
   </section>
@@ -1177,6 +1419,15 @@
           <a href="https://wa.me/5519988344341?text=Ol%C3%A1%20tia%20Ju!%20Gostaria%20de%20consultar%20valores%20e%20vagas%20de%20hospedagem%20para%20o%20meu%20pet." class="btn-service" target="_blank">Fazer Reserva</a>
         </div>
       </div>
+
+      <!-- GARANTIA DE MELHOR PROPOSTA -->
+      <div class="guarantee-card">
+        <div class="guarantee-icon">🤝</div>
+        <div class="guarantee-content">
+          <h4>Garantia de Melhor Proposta</h4>
+          <p>Se você recebeu um orçamento menor de outra hospedagem ou daycare familiar no Taquaral/Campinas que ofereça a mesma estrutura, cuidado livre de gaiolas e supervisão técnica (bióloga e auxiliar de veterinária), nos envie a proposta! Faremos uma conversa amigável para cobrir a oferta e garantir o melhor para o seu pet.</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -1206,7 +1457,7 @@
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
           </button>
           <div class="faq-answer">
-            <p>Para a segurança de todos os cães, exigimos que a vacinação esteja rigorosamente em dia (V10, Raiva e Gripe), além de vermifugação recente e aplicação de antipulgas/carrapatos na entrada da hospedagem.</p>
+            <p>Para a segurança de todos os cães, exigimos que a vacinação esteja rigorosamente em dia (V10 e Raiva), além de vermifugação recente.</p>
           </div>
         </div>
         <!-- Q3 -->
@@ -1251,9 +1502,7 @@
     <div class="container">
       <div class="footer-content">
         <a href="#" class="logo-container">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 5c.67 0 1.35.09 2 .26 1.78-2 2.5-1.85 2.5-1.85.5.8 1.5 2.45.5 4.5 1.8 1.9 2.5 4.15 2.5 6.75 0 6-3.5 7.5-7.5 7.5-3.6 0-7.5-1.1-7.5-7.5 0-2.6.7-4.85 2.5-6.75-.9-2-.05-3.7.5-4.5 0 0 .7-.15 2.5 1.85.65-.17 1.33-.26 2-.26z"/>
-          </svg>
+          <img src="./images/logo.png" alt="Carinho no Focinho Logo" class="logo-img">
           <span class="logo-text">Carinho<span>noFocinho</span></span>
         </a>
         <ul class="footer-links">
@@ -1268,6 +1517,23 @@
   </footer>
 
   <script>
+    // Video Tour Play Function
+    function playTourVideo() {
+      const cover = document.getElementById('videoCover');
+      const overlay = document.getElementById('videoOverlay');
+      const video = document.getElementById('tourVideoPlayer');
+      
+      video.classList.add('active');
+      video.play();
+      cover.style.opacity = '0';
+      overlay.style.opacity = '0';
+      
+      setTimeout(() => {
+        cover.style.display = 'none';
+        overlay.style.display = 'none';
+      }, 500);
+    }
+
     // FAQ Accordion JavaScript
     const faqQuestions = document.querySelectorAll('.faq-question');
 

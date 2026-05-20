@@ -124,5 +124,15 @@
     "text": "Chamar no WhatsApp",
     "url": "https://wa.me/5519988344341?text=Ol%C3%A1%20tia%20Ju!%20Quero%20conversar%20sobre%20a%20hospedagem/creche%20do%20meu%20pet."
   },
+  "instagram_video": {
+    "title": "Conheça o Nosso Quintal e Espaço",
+    "subtitle": "Assista ao vídeo e veja como é a rotina de diversão, carinho e relaxamento livre de gaiolas no Carinho no Focinho.",
+    "url": "https://www.instagram.com/p/DEp_U9wP7D0/",
+    "embed_placeholder_image": "./images/dogs_playing.png"
+  },
+  "best_price_guarantee": {
+    "title": "Garantia de Melhor Proposta 🤝",
+    "description": "Se você recebeu um orçamento menor de outra hospedagem ou daycare familiar no Taquaral/Campinas que ofereça a mesma estrutura, cuidado livre de gaiolas e supervisão técnica (bióloga e auxiliar de veterinária), nos envie a proposta! Faremos uma conversa amigável para cobrir a oferta e garantir o melhor para o seu pet."
+  },
   "footer_text": "Carinho no Focinho - Hospedagem Pet & Daycare. Taquaral, Campinas - SP."
 }
