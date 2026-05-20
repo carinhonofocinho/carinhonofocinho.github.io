@@ -1,0 +1,1299 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carinho no Focinho | Hospedagem Pet & Daycare Familiar no Taquaral, Campinas</title>
+  <meta name="description" content="Hospedagem e creche pet em ambiente 100% familiar e livre de gaiolas no Taquaral, Campinas. Cuidado com carinho por bióloga e auxiliar veterinária.">
+  
+  <!-- SEO & Social Meta Tags -->
+  <meta property="og:title" content="Carinho no Focinho | Hospedagem Pet & Daycare Familiar no Taquaral, Campinas">
+  <meta property="og:description" content="Hospedagem e creche pet em ambiente 100% familiar e livre de gaiolas em Campinas. Cuidado especializado com bióloga e auxiliar veterinária.">
+  <meta property="og:image" content="./images/hero_dog.png">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet">
+  
+  <style>
+    /* RESET & BASE */
+    :root {
+      --primary: #2563EB;
+      --primary-hover: #1D4ED8;
+      --accent: #10B981;
+      --accent-soft: #ECFDF5;
+      --bg: #FFFFFF;
+      --bg-alt: #F8FAFC;
+      --text: #0F172A;
+      --text-muted: #475569;
+      --border: #E2E8F0;
+      --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+      --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+      --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+      --font-title: 'Outfit', sans-serif;
+      --font-body: 'Inter', sans-serif;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-body);
+      color: var(--text);
+      background-color: var(--bg);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* HEADER / NAVBAR */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.8);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-b: 1px solid var(--border);
+      transition: background 0.3s ease;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 0;
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+
+    .logo-text {
+      font-family: var(--font-title);
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--text);
+      letter-spacing: -0.5px;
+    }
+
+    .logo-text span {
+      color: var(--primary);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-muted);
+      font-weight: 500;
+      font-size: 0.95rem;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+    }
+
+    .btn-nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--primary);
+      color: white;
+      text-decoration: none;
+      padding: 10px 20px;
+      border-radius: 9999px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: all 0.2s ease;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-nav-cta:hover {
+      background-color: var(--primary-hover);
+      transform: translateY(-1px);
+      box-shadow: var(--shadow);
+    }
+
+    /* HERO SECTION */
+    .hero {
+      padding: 80px 0;
+      background-color: var(--bg);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 64px;
+      align-items: center;
+    }
+
+    .hero-content {
+      max-width: 600px;
+    }
+
+    .badge-hero {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--accent-soft);
+      color: var(--accent);
+      padding: 6px 16px;
+      border-radius: 9999px;
+      font-weight: 600;
+      font-size: 0.85rem;
+      margin-bottom: 24px;
+      border: 1px solid rgba(16, 185, 129, 0.2);
+    }
+
+    .hero-title {
+      font-family: var(--font-title);
+      font-size: 3.25rem;
+      font-weight: 900;
+      line-height: 1.15;
+      color: var(--text);
+      letter-spacing: -1px;
+      margin-bottom: 24px;
+    }
+
+    .hero-title span {
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-desc {
+      font-size: 1.15rem;
+      color: var(--text-muted);
+      margin-bottom: 40px;
+      font-weight: 400;
+    }
+
+    .hero-ctas {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background-color: var(--primary);
+      color: white;
+      text-decoration: none;
+      padding: 16px 32px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 1.05rem;
+      transition: all 0.25s ease;
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--primary-hover);
+      transform: translateY(-2px) scale(1.01);
+      box-shadow: 0 8px 20px rgba(37, 99, 235, 0.35);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: white;
+      color: var(--text-muted);
+      text-decoration: none;
+      padding: 16px 32px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 1.05rem;
+      border: 1px solid var(--border);
+      transition: all 0.25s ease;
+    }
+
+    .btn-secondary:hover {
+      color: var(--text);
+      border-color: var(--text);
+      background-color: var(--bg-alt);
+    }
+
+    .hero-image-wrapper {
+      position: relative;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      transform: rotate(1deg);
+      transition: transform 0.3s ease;
+    }
+
+    .hero-image-wrapper:hover {
+      transform: rotate(0deg) scale(1.02);
+    }
+
+    .hero-image {
+      width: 100%;
+      height: 480px;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* TRUST BAR */
+    .trust-bar {
+      padding: 24px 0;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      background-color: var(--bg-alt);
+      text-align: center;
+    }
+
+    .trust-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+
+    .trust-stars {
+      color: #FBBF24;
+      display: flex;
+      gap: 2px;
+    }
+
+    /* SECTION BASICS */
+    .section {
+      padding: 100px 0;
+    }
+
+    .section-alt {
+      background-color: var(--bg-alt);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 64px;
+    }
+
+    .section-title {
+      font-family: var(--font-title);
+      font-size: 2.5rem;
+      font-weight: 800;
+      letter-spacing: -0.7px;
+      margin-bottom: 16px;
+    }
+
+    .section-subtitle {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+    }
+
+    /* FEATURES GRID */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 32px;
+    }
+
+    .feature-card {
+      background-color: white;
+      padding: 40px;
+      border-radius: 20px;
+      border: 1px solid var(--border);
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--primary);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .feature-icon-wrapper {
+      width: 64px;
+      height: 64px;
+      border-radius: 16px;
+      background-color: var(--bg-alt);
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.75rem;
+      margin-bottom: 24px;
+      transition: all 0.3s ease;
+    }
+
+    .feature-card:hover .feature-icon-wrapper {
+      background-color: var(--primary);
+      color: white;
+    }
+
+    .feature-card h3 {
+      font-family: var(--font-title);
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      letter-spacing: -0.3px;
+    }
+
+    .feature-card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    /* THE SPACE GALLERY */
+    .space-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .space-gallery {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .gallery-img-wrapper {
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      position: relative;
+    }
+
+    .gallery-img-wrapper::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(15, 23, 42, 0.4), transparent);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .gallery-img-wrapper:hover::after {
+      opacity: 1;
+    }
+
+    .gallery-img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    .gallery-img-wrapper:hover .gallery-img {
+      transform: scale(1.05);
+    }
+
+    .space-content h2 {
+      font-family: var(--font-title);
+      font-size: 2.25rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-bottom: 20px;
+    }
+
+    .space-content p {
+      color: var(--text-muted);
+      margin-bottom: 24px;
+      font-size: 1.05rem;
+    }
+
+    .space-list {
+      list-style: none;
+      margin-bottom: 32px;
+    }
+
+    .space-list li {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+      font-weight: 500;
+      color: var(--text);
+    }
+
+    .space-list li svg {
+      color: var(--accent);
+    }
+
+    /* TESTIMONIALS */
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 32px;
+    }
+
+    .testimonial-card {
+      background-color: white;
+      padding: 40px;
+      border-radius: 24px;
+      border: 1px solid var(--border);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .testimonial-stars {
+      color: #FBBF24;
+      display: flex;
+      gap: 4px;
+      margin-bottom: 20px;
+    }
+
+    .testimonial-text {
+      font-size: 1rem;
+      color: var(--text-muted);
+      italic: true;
+      margin-bottom: 32px;
+      line-height: 1.6;
+    }
+
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .author-avatar {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background-color: var(--bg-alt);
+      font-family: var(--font-title);
+      font-weight: 700;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid var(--border);
+    }
+
+    .author-info strong {
+      display: block;
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+
+    .author-info span {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    /* SERVICES & PRICING */
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .service-card {
+      background-color: white;
+      border-radius: 24px;
+      border: 1px solid var(--border);
+      padding: 48px;
+      position: relative;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .service-card.featured {
+      border: 2px solid var(--primary);
+      box-shadow: var(--shadow);
+    }
+
+    .service-badge {
+      position: absolute;
+      top: -14px;
+      left: 50%;
+      transform: translateX(-50%);
+      background-color: var(--primary);
+      color: white;
+      padding: 6px 16px;
+      border-radius: 9999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .service-header h3 {
+      font-family: var(--font-title);
+      font-size: 1.75rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+      letter-spacing: -0.5px;
+    }
+
+    .service-price {
+      font-family: var(--font-title);
+      font-size: 2.25rem;
+      font-weight: 800;
+      color: var(--text);
+      margin: 16px 0 24px;
+    }
+
+    .service-price span {
+      font-size: 0.95rem;
+      font-family: var(--font-body);
+      color: var(--text-muted);
+      font-weight: 400;
+    }
+
+    .service-desc {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-bottom: 32px;
+    }
+
+    .service-features {
+      list-style: none;
+      margin-bottom: 40px;
+      text-align: left;
+    }
+
+    .service-features li {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--bg-alt);
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+
+    .service-features li svg {
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .btn-service {
+      display: block;
+      width: 100%;
+      text-align: center;
+      padding: 16px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1rem;
+      transition: all 0.2s ease;
+      background-color: var(--bg-alt);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .service-card.featured .btn-service {
+      background-color: var(--primary);
+      color: white;
+      border: none;
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.15);
+    }
+
+    .service-card.featured .btn-service:hover {
+      background-color: var(--primary-hover);
+      box-shadow: 0 6px 18px rgba(37, 99, 235, 0.25);
+    }
+
+    .btn-service:hover {
+      background-color: var(--border);
+    }
+
+    /* FAQ ACCORDION */
+    .faq-container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+      padding: 24px 0;
+    }
+
+    .faq-question {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: none;
+      border: none;
+      width: 100%;
+      text-align: left;
+      font-family: var(--font-title);
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--text);
+      cursor: pointer;
+      padding: 4px 0;
+    }
+
+    .faq-question svg {
+      transition: transform 0.2s ease;
+      color: var(--text-muted);
+      flex-shrink: 0;
+    }
+
+    .faq-question.active svg {
+      transform: rotate(180deg);
+      color: var(--primary);
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease-out;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .faq-answer p {
+      padding-top: 16px;
+      line-height: 1.6;
+    }
+
+    /* FINAL CTA */
+    .cta-banner {
+      padding: 100px 0;
+      background-color: var(--bg);
+    }
+
+    .cta-banner-content {
+      background: linear-gradient(135deg, #EFF6FF 0%, #ECFDF5 100%);
+      border: 1px solid var(--border);
+      border-radius: 32px;
+      padding: 80px 48px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-banner-content h2 {
+      font-family: var(--font-title);
+      font-size: 2.75rem;
+      font-weight: 900;
+      letter-spacing: -0.7px;
+      margin-bottom: 16px;
+      color: var(--text);
+    }
+
+    .cta-banner-content p {
+      font-size: 1.15rem;
+      color: var(--text-muted);
+      max-width: 600px;
+      margin: 0 auto 40px;
+    }
+
+    /* FOOTER */
+    footer {
+      background-color: var(--bg);
+      border-top: 1px solid var(--border);
+      padding: 60px 0;
+      color: var(--text-muted);
+    }
+
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 24px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 24px;
+      list-style: none;
+    }
+
+    .footer-links a {
+      text-decoration: none;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      transition: color 0.2s ease;
+    }
+
+    .footer-links a:hover {
+      color: var(--text);
+    }
+
+    .footer-copy {
+      font-size: 0.9rem;
+    }
+
+    /* FLOATING WHATSAPP BUTTON */
+    .floating-whatsapp {
+      position: fixed;
+      bottom: 32px;
+      right: 32px;
+      width: 64px;
+      height: 64px;
+      background-color: #25D366;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      box-shadow: 0 4px 16px rgba(37, 211, 102, 0.4);
+      z-index: 1000;
+      transition: all 0.3s ease;
+      text-decoration: none;
+    }
+
+    .floating-whatsapp::after {
+      content: "";
+      position: absolute;
+      inset: -4px;
+      border-radius: 50%;
+      border: 2px solid #25D366;
+      opacity: 0.4;
+      animation: pulse 2s infinite;
+    }
+
+    .floating-whatsapp:hover {
+      transform: scale(1.1);
+      box-shadow: 0 8px 24px rgba(37, 211, 102, 0.6);
+    }
+
+    @keyframes pulse {
+      0% {
+        transform: scale(1);
+        opacity: 0.6;
+      }
+      100% {
+        transform: scale(1.3);
+        opacity: 0;
+      }
+    }
+
+    /* RESPONSIVE DESIGN */
+    @media (max-width: 1024px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 48px;
+        text-align: center;
+      }
+
+      .hero-content {
+        max-width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .hero-ctas {
+        justify-content: center;
+      }
+
+      .hero-image {
+        height: 380px;
+      }
+
+      .space-grid {
+        grid-template-columns: 1fr;
+        gap: 48px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+      }
+
+      .hero-title {
+        font-size: 2.5rem;
+      }
+
+      .section-title {
+        font-size: 2rem;
+      }
+
+      .services-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .cta-banner-content {
+        padding: 48px 24px;
+      }
+
+      .cta-banner-content h2 {
+        font-size: 2rem;
+      }
+
+      .footer-content {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- FLOATING WHATSAPP -->
+  <a href="https://wa.me/5519988344341?text=Ol%C3%A1%20tia%20Ju!%20Quero%20conversar%20sobre%20a%20hospedagem/creche%20do%20meu%20pet." class="floating-whatsapp" target="_blank" aria-label="Falar no WhatsApp">
+    <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.858-4.379 9.86-9.761.001-2.607-1.004-5.059-2.83-6.892-1.827-1.83-4.259-2.837-6.877-2.837-5.443 0-9.865 4.382-9.867 9.763-.001 1.73.473 3.42 1.368 4.908l-.989 3.607 3.71-.972zm11.724-4.82c-.104-.174-.388-.28-.775-.473-.388-.194-2.296-1.133-2.648-1.26-.352-.127-.61-.19-.863.19-.252.379-.98 1.261-1.201 1.512-.22.253-.443.281-.83.087-.388-.193-1.637-.602-3.115-1.921-1.15-1.026-1.925-2.293-2.15-2.681-.22-.389-.023-.6.171-.793.176-.174.388-.452.582-.678.194-.225.258-.388.388-.647.13-.258.064-.485-.032-.678-.096-.194-.863-2.079-1.187-2.861-.315-.76-.639-.657-.863-.668-.223-.01-.478-.012-.734-.012-.255 0-.671.096-.1.02.571.597 1.94 1.942 2.213 2.1 2.766 2.222 2.766 5.258 0 7.48L11.83 20.89c-2.483.99-4.307.729-5.184.582-.416-.07-1.26-.263-2.297-1.26-.351-.339-.553-.8-.553-1.28v-1.1c.383-.356.764-.712 1.15-1.07zm0 0"/></svg>
+  </a>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container">
+      <nav>
+        <a href="#" class="logo-container">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 5c.67 0 1.35.09 2 .26 1.78-2 2.5-1.85 2.5-1.85.5.8 1.5 2.45.5 4.5 1.8 1.9 2.5 4.15 2.5 6.75 0 6-3.5 7.5-7.5 7.5-3.6 0-7.5-1.1-7.5-7.5 0-2.6.7-4.85 2.5-6.75-.9-2-.05-3.7.5-4.5 0 0 .7-.15 2.5 1.85.65-.17 1.33-.26 2-.26z"/>
+            <path d="M8 14c.5 1 1.5 2 4 2s3.5-1 4-2"/>
+          </svg>
+          <span class="logo-text">Carinho<span>noFocinho</span></span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="#diferenciais">Diferenciais</a></li>
+          <li><a href="#espaco">O Espaço</a></li>
+          <li><a href="#depoimentos">Depoimentos</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#faq">Dúvidas</a></li>
+        </ul>
+        <a href="https://wa.me/5519988344341?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20a%20hospedagem%20e%20creche!" class="btn-nav-cta" target="_blank">
+          Falar com a tia Ju
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="badge-hero">
+            <span style="font-size: 1.1rem; line-height: 1;">🐾</span> Hospedagem Familiar & Daycare
+          </div>
+          <h1 class="hero-title">Viaje sem culpa. Seu pet em um <span>lar de verdade.</span></h1>
+          <p class="hero-desc">Hospedagem pet familiar e creche no Taquaral, Campinas. Ambiente 100% livre de gaiolas e cuidado individualizado por bióloga e auxiliar veterinária.</p>
+          <div class="hero-ctas">
+            <a href="https://wa.me/5519988344341?text=Ol%C3%A1%20tia%20Ju!%20Gostaria%20de%20reservar%20uma%20vaga%20de%20hospedagem%20para%20meu%20pet." class="btn-primary" target="_blank">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 9h12v2H6V9zm8 5H6v-2h8v2zm4-6H6V6h12v2z"/></svg>
+              Reservar Vaga
+            </a>
+            <a href="https://www.instagram.com/carinhonofocinho.petsitter/" class="btn-secondary" target="_blank">
+              Ver rotina no Instagram
+            </a>
+          </div>
+        </div>
+        <div class="hero-image-wrapper">
+          <img src="./images/hero_dog.png" alt="Cão feliz brincando no gramado" class="hero-image" priority="true">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <section class="trust-bar">
+    <div class="container">
+      <div class="trust-container">
+        <div class="trust-item">
+          <div class="trust-stars">★ ★ ★ ★ ★</div>
+          <span>Avaliação 5.0 no Google Maps</span>
+        </div>
+        <div class="trust-item">
+          <span>🏠 Sem gaiolas ou canis</span>
+        </div>
+        <div class="trust-item">
+          <span>🧬 Supervisionado por Bióloga</span>
+        </div>
+        <div class="trust-item">
+          <span>📸 Fotos e vídeos ao longo do dia</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIFERENCIAIS -->
+  <section id="diferenciais" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">O carinho que seu melhor amigo merece</h2>
+        <p class="section-subtitle">Aqui ele não é apenas mais um hóspede. Ele faz parte da nossa rotina e convive livremente conosco.</p>
+      </div>
+      
+      <div class="features-grid">
+        <!-- Feature 1 -->
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">
+            🧬
+          </div>
+          <h3>Cuidado Técnico</h3>
+          <p>Supervisão especializada por bióloga e auxiliar veterinária. Medicamentos e dietas especiais administrados estritamente na hora certa.</p>
+        </div>
+        <!-- Feature 2 -->
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">
+            🏡
+          </div>
+          <h3>Ambiente Familiar</h3>
+          <p>Toda a estadia é feita dentro de casa, com livre acesso ao quintal e às salas. Seu pet se sentirá seguro, como no próprio lar.</p>
+        </div>
+        <!-- Feature 3 -->
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">
+            📸
+          </div>
+          <h3>Notícias Diárias</h3>
+          <p>Enviamos atualizações periódicas por fotos e vídeos no WhatsApp para que você possa curtir sua viagem com o coração leve.</p>
+        </div>
+        <!-- Feature 4 -->
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">
+            🐕
+          </div>
+          <h3>Socialização Segura</h3>
+          <p>Interações saudáveis e brincadeiras organizadas junto às nossas dóceis anfitriãs de quatro patas.</p>
+        </div>
+        <!-- Feature 5 -->
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">
+            🧼
+          </div>
+          <h3>Higiene e Segurança</h3>
+          <p>Ambiente desinfetado diariamente com produtos de uso veterinário, garantindo segurança total contra germes e parasitas.</p>
+        </div>
+        <!-- Feature 6 -->
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">
+            ❤️
+          </div>
+          <h3>Amor e Dedicação</h3>
+          <p>Brincadeiras, gasto de energia e carinho ilimitado. Cuidamos com a mesma dedicação que você cuida.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- O ESPAÇO GALLERY -->
+  <section id="espaco" class="section section-alt">
+    <div class="container">
+      <div class="space-grid">
+        <div class="space-gallery">
+          <div class="gallery-img-wrapper">
+            <img src="./images/cozy_living.png" alt="Cão descansando na caminha" class="gallery-img">
+          </div>
+          <div class="gallery-img-wrapper" style="margin-top: 20px;">
+            <img src="./images/dogs_playing.png" alt="Cães socializando no quintal" class="gallery-img">
+          </div>
+          <div class="gallery-img-wrapper" style="grid-column: span 2;">
+            <img src="./images/hero_dog.png" alt="Cão correndo na grama" class="gallery-img" style="height: 180px;">
+          </div>
+        </div>
+        <div class="space-content">
+          <h2>Um lar com espaço de sobra para brincar e relaxar</h2>
+          <p>Nossa casa no Taquaral foi totalmente adaptada para receber hóspedes de quatro patas. Nada de canis ou cercados restritivos: aqui, a rotina é ativa e confortável.</p>
+          <ul class="space-list">
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+              Quintal gramado, seguro e com portões duplos
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+              Salas frescas e caminhas confortáveis à disposição
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+              Enriquecimento ambiental para gasto de energia mental e física
+            </li>
+          </ul>
+          <a href="https://wa.me/5519988344341?text=Ol%C3%A1%20tia%20Ju!%20Gostaria%20de%20agendar%20uma%20visita%20para%20conhecer%20o%20espa%C3%A7o." class="btn-secondary" target="_blank">Agendar Visita Sem Compromisso</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section id="depoimentos" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">O que dizem os tutores</h2>
+        <p class="section-subtitle">A confiança de quem viaja tranquilo e deixa seu pet no Carinho no Focinho.</p>
+      </div>
+      
+      <div class="testimonials-grid">
+        <!-- Testimonial 1 -->
+        <div class="testimonial-card">
+          <div>
+            <div class="testimonial-stars">★ ★ ★ ★ ★</div>
+            <p class="testimonial-text">"Atendimento muito bom. A Ju tem muita habilidade e carinho para tratar os animais. O Ringo ficou super bem o tempo que passou com ela. Ela me enviou vídeos, fotos da rotina dele e assim pude ficar tranquila... Gratidão Juliana."</p>
+          </div>
+          <div class="testimonial-author">
+            <div class="author-avatar">RC</div>
+            <div class="author-info">
+              <strong>Rita Cássia</strong>
+              <span>Tutora do Ringo</span>
+            </div>
+          </div>
+        </div>
+        <!-- Testimonial 2 -->
+        <div class="testimonial-card">
+          <div>
+            <div class="testimonial-stars">★ ★ ★ ★ ★</div>
+            <p class="testimonial-text">"Tia Juliana foi muito amorosa e atenciosa, sempre mandando fotos e vídeos enquanto estávamos estudando. Com certeza recomendo pelo excelente trabalho, pela dedicação e pelo amor que transmitiu nos seus cuidados com a Lua."</p>
+          </div>
+          <div class="testimonial-author">
+            <div class="author-avatar">RM</div>
+            <div class="author-info">
+              <strong>Roberta Moraes</strong>
+              <span>Tutora da Lua</span>
+            </div>
+          </div>
+        </div>
+        <!-- Testimonial 3 -->
+        <div class="testimonial-card">
+          <div>
+            <div class="testimonial-stars">★ ★ ★ ★ ★</div>
+            <p class="testimonial-text">"Carinho no focinho é o que há de melhor para a minha Cindy. Espaço mais do que adequado. Cuidados especiais, minha pet se sente em casa. Juliana é extremamente competente, responsável e preparada. Confio e recomendo."</p>
+          </div>
+          <div class="testimonial-author">
+            <div class="author-avatar">DB</div>
+            <div class="author-info">
+              <strong>Denise Boscolo</strong>
+              <span>Tutora da Cindy</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS & PREÇOS -->
+  <section id="servicos" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Nossos Serviços</h2>
+        <p class="section-subtitle">Escolha o formato que melhor se adapta às necessidades do seu pet e da sua rotina.</p>
+      </div>
+      
+      <div class="services-grid">
+        <!-- Plan 1 -->
+        <div class="service-card">
+          <div class="service-header">
+            <h3>Daycare (Creche)</h3>
+            <p class="service-desc">Perfeito para cães ativos que precisam gastar energia física e mental, além de socializar com segurança.</p>
+            <div class="service-price">Consulte<span>/dia</span></div>
+          </div>
+          <ul class="service-features">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+              Socialização supervisionada
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+              Atividades e estímulo cognitivo
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+              Relatórios fotográficos diários
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+              Orientação técnica de bióloga
+            </li>
+          </ul>
+          <a href="https://wa.me/5519988344341?text=Ol%C3%A1%20tia%20Ju!%20Gostaria%20de%20saber%20valores%20para%20a%20creche/daycare%20do%20meu%20pet." class="btn-service" target="_blank">Consultar Valores</a>
+        </div>
+        
+        <!-- Plan 2 (Featured) -->
+        <div class="service-card featured">
+          <div class="service-badge">Mais Procurado</div>
+          <div class="service-header">
+            <h3>Hospedagem Familiar</h3>
+            <p class="service-desc">O hotelzinho aconchegante para as suas viagens. A atenção constante que ele receberia no próprio lar.</p>
+            <div class="service-price">Consulte<span>/diária</span></div>
+          </div>
+          <ul class="service-features">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+              Estadia 100% familiar (livre de gaiolas)
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+              Administração de dietas e medicamentos
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+              Atualizações frequentes em fotos/vídeos
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+              Passeios e enriquecimento ambiental
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+              Supervisão e monitoramento 24h
+            </li>
+          </ul>
+          <a href="https://wa.me/5519988344341?text=Ol%C3%A1%20tia%20Ju!%20Gostaria%20de%20consultar%20valores%20e%20vagas%20de%20hospedagem%20para%20o%20meu%20pet." class="btn-service" target="_blank">Fazer Reserva</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ SECTION -->
+  <section id="faq" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Perguntas Frequentes</h2>
+        <p class="section-subtitle">Esclareça suas principais dúvidas sobre o funcionamento do nosso espaço.</p>
+      </div>
+      
+      <div class="faq-container">
+        <!-- Q1 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            Como funciona a adaptação do pet?
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Antes da primeira hospedagem ou início na creche, nós realizamos uma avaliação de comportamento e um dia de teste de adaptação. Isso garante que o pet se sinta confortável com o ambiente e com as anfitriãs caninas da casa, garantindo uma convivência harmoniosa.</p>
+          </div>
+        </div>
+        <!-- Q2 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            Quais são as exigências para o pet se hospedar?
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Para a segurança de todos os cães, exigimos que a vacinação esteja rigorosamente em dia (V10, Raiva e Gripe), além de vermifugação recente e aplicação de antipulgas/carrapatos na entrada da hospedagem.</p>
+          </div>
+        </div>
+        <!-- Q3 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            Vocês aceitam cães de qualquer porte ou temperamento?
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Como vivemos em um lar sem baias e focamos em convívio social, aceitamos apenas cães que sejam comprovadamente sociáveis com outros cães e pessoas. Fazemos uma triagem prévia para garantir que o seu e os outros pets estejam seguros.</p>
+          </div>
+        </div>
+        <!-- Q4 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            Se meu cão precisar de medicação, como é feito?
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Como a tia Juliana é auxiliar veterinária habilitada, medicamentos orais ou tópicos são administrados com total precisão técnica de acordo com a receita prescrita pelo veterinário do seu pet. Não realizamos procedimentos invasivos, mas o cuidado de rotina é garantido.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="container">
+      <div class="cta-banner-content">
+        <h2>Seu pet vai adorar as férias com a gente!</h2>
+        <p>Vagas limitadas por período para garantir que cada pet receba atenção exclusiva e os melhores cuidados.</p>
+        <a href="https://wa.me/5519988344341?text=Ol%C3%A1%20tia%20Ju!%20Gostaria%20de%20reservar%20vagas%20para%20o%20meu%20pet." class="btn-primary" target="_blank">
+          Converse com a Tia Ju
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <a href="#" class="logo-container">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 5c.67 0 1.35.09 2 .26 1.78-2 2.5-1.85 2.5-1.85.5.8 1.5 2.45.5 4.5 1.8 1.9 2.5 4.15 2.5 6.75 0 6-3.5 7.5-7.5 7.5-3.6 0-7.5-1.1-7.5-7.5 0-2.6.7-4.85 2.5-6.75-.9-2-.05-3.7.5-4.5 0 0 .7-.15 2.5 1.85.65-.17 1.33-.26 2-.26z"/>
+          </svg>
+          <span class="logo-text">Carinho<span>noFocinho</span></span>
+        </a>
+        <ul class="footer-links">
+          <li><a href="#diferenciais">Diferenciais</a></li>
+          <li><a href="#espaco">Espaço</a></li>
+          <li><a href="#depoimentos">Depoimentos</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+        </ul>
+        <p class="footer-copy">&copy; 2026 Carinho no Focinho. Todos os direitos reservados. Taquaral, Campinas - SP.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // FAQ Accordion JavaScript
+    const faqQuestions = document.querySelectorAll('.faq-question');
+
+    faqQuestions.forEach(question => {
+      question.addEventListener('click', () => {
+        const answer = question.nextElementSibling;
+        const isActive = question.classList.contains('active');
+
+        // Close all other FAQs
+        faqQuestions.forEach(item => {
+          if (item !== question) {
+            item.classList.remove('active');
+            item.nextElementSibling.style.maxHeight = null;
+          }
+        });
+
+        // Toggle current FAQ
+        if (isActive) {
+          question.classList.remove('active');
+          answer.style.maxHeight = null;
+        } else {
+          question.classList.add('active');
+          answer.style.maxHeight = answer.scrollHeight + "px";
+        }
+      });
+    });
+  </script>
+</body>
+</html>

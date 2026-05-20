@@ -1,0 +1,128 @@
+{
+  "brand": "Carinho no Focinho",
+  "title": "Hospedagem Pet & Daycare Familiar no Taquaral, Campinas | Carinho no Focinho",
+  "meta_description": "Hospedagem e creche pet em ambiente 100% familiar e livre de gaiolas em Campinas. Cuidado com carinho por bióloga e auxiliar veterinária.",
+  "design_style": "clean-minimal",
+  "nav_links": [
+    { "text": "Diferenciais", "url": "#diferenciais" },
+    { "text": "O Espaço", "url": "#espaco" },
+    { "text": "Depoimentos", "url": "#depoimentos" },
+    { "text": "Planos", "url": "#planos" }
+  ],
+  "nav_cta": {
+    "text": "Falar no WhatsApp",
+    "url": "https://wa.me/5519988344341?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20a%20hospedagem%20e%20creche!"
+  },
+  "hero": {
+    "headline": "Viaje sem culpa. Seu pet hospedado em um lar de verdade.",
+    "subheadline": "Hospedagem pet familiar e daycare no Taquaral, Campinas. Livre de gaiolas e cuidado com todo o amor por bióloga e auxiliar veterinária.",
+    "primary_cta": {
+      "text": "Reserve a Estadia",
+      "url": "https://wa.me/5519988344341?text=Ol%C3%A1%20tia%20Ju!%20Gostaria%20de%20reservar%20uma%20vaga%20de%20hospedagem%20para%20meu%20pet."
+    },
+    "secondary_cta": {
+      "text": "Ver Rotina no Instagram",
+      "url": "https://www.instagram.com/carinhonofocinho.petsitter/"
+    }
+  },
+  "features": {
+    "title": "O cuidado que seu melhor amigo merece",
+    "subtitle": "Aqui, seu pet não fica em baias ou gaiolas. Ele faz parte da nossa rotina em um lar aconchegante e seguro.",
+    "items": [
+      {
+        "icon": "🧬",
+        "title": "Supervisão de Especialista",
+        "description": "Cuidado profissional liderado pela Juliana, bióloga e auxiliar de veterinária habilitada."
+      },
+      {
+        "icon": "🏡",
+        "title": "Ambiente 100% Familiar",
+        "description": "Estadia em casa com quintal espaçoso, área de brincadeiras e caminhas confortáveis."
+      },
+      {
+        "icon": "📸",
+        "title": "Relatórios Diários",
+        "description": "Envio constante de fotos e vídeos para você acompanhar de perto a felicidade do seu pet."
+      },
+      {
+        "icon": "🐕",
+        "title": "Socialização Controlada",
+        "description": "Interações saudáveis e seguras com nossas anfitriãs pets dóceis e receptivas."
+      },
+      {
+        "icon": "🧼",
+        "title": "Higiene & Bem-estar",
+        "description": "Espaço limpo e desinfetado diariamente com produtos seguros para a saúde dos animais."
+      },
+      {
+        "icon": "❤️",
+        "title": "Rotina Respeitada",
+        "description": "Mantemos os mesmos horários de alimentação, medicamentos e passeios que ele já tem em casa."
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "O que dizem os pais e mães de pet (5.0 ★ no Google)",
+    "items": [
+      {
+        "quote": "A Ju tem muita habilidade e carinho. O Ringo ficou super bem, recebi vídeos e fotos da rotina dele e pude viajar tranquila.",
+        "name": "Rita Cássia",
+        "title": "Tutora do Ringo",
+        "company": "Campinas"
+      },
+      {
+        "quote": "Juliana foi muito amorosa e atenciosa, sempre mandando fotos e vídeos. Recomendo pelo excelente trabalho e dedicação.",
+        "name": "Roberta Moraes",
+        "title": "Tutora da Lua",
+        "company": "Campinas"
+      },
+      {
+        "quote": "Espaço mais do que adequado. Cuidados especiais, minha pet se sente em casa. Juliana é extremamente competente e responsável.",
+        "name": "Denise Boscolo",
+        "title": "Tutora da Cindy",
+        "company": "Campinas"
+      }
+    ]
+  },
+  "pricing": {
+    "title": "Nossos Serviços",
+    "plans": [
+      {
+        "name": "Daycare (Creche)",
+        "price": "Consulte",
+        "description": "Para gastar energia, brincar e socializar durante o dia enquanto você trabalha ou estuda.",
+        "features": [
+          "Socialização supervisionada",
+          "Atividades recreativas e estímulo cognitivo",
+          "Fotos e vídeos ao longo do dia",
+          "Cuidado por bióloga e auxiliar veterinária"
+        ],
+        "cta_text": "Consultar Valores",
+        "cta_url": "https://wa.me/5519988344341?text=Ol%C3%A1!%20Gostaria%20de%20saber%20valores%20para%20o%20Daycare%20(Creche).",
+        "featured": false
+      },
+      {
+        "name": "Hospedagem Familiar",
+        "price": "Consulte",
+        "description": "Estadia completa para suas viagens, em ambiente doméstico e com atenção 24 horas por dia.",
+        "features": [
+          "Hospedagem 100% livre de gaiolas",
+          "Administração de medicamentos e rotina alimentar",
+          "Brincadeiras e enriquecimento ambiental",
+          "Atualizações frequentes no WhatsApp",
+          "Supervisão constante de especialista"
+        ],
+        "cta_text": "Reservar Vaga",
+        "cta_url": "https://wa.me/5519988344341?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20vagas%20e%20valores%20de%20hospedagem.",
+        "featured": true
+      }
+    ]
+  },
+  "cta": {
+    "headline": "Quer garantir o bem-estar do seu melhor amigo?",
+    "subheadline": "Reserve agora a hospedagem ou creche na melhor casa pet do Taquaral. Vagas limitadas para garantir atendimento exclusivo.",
+    "text": "Chamar no WhatsApp",
+    "url": "https://wa.me/5519988344341?text=Ol%C3%A1%20tia%20Ju!%20Quero%20conversar%20sobre%20a%20hospedagem/creche%20do%20meu%20pet."
+  },
+  "footer_text": "Carinho no Focinho - Hospedagem Pet & Daycare. Taquaral, Campinas - SP."
+}
